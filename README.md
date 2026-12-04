@@ -1,2 +1,2 @@
 # info_sys
-info sys course 
+info sys course project 
